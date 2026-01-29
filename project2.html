@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Django Student Enquiry System | Faisal Khurshid</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    background:#0f172a;
+    color:#e5e7eb;
+    font-family:'Poppins',sans-serif;
+}
+.navbar{
+    background:#020617;
+}
+.hero{
+    padding:80px 0;
+    background:linear-gradient(135deg,#020617,#020617);
+}
+.hero h1{
+    color:#38bdf8;
+    font-weight:700;
+}
+.hero p{
+    color:#cbd5f5;
+    font-size:18px;
+}
+.section{
+    padding:70px 0;
+}
+.section-title{
+    color:#38bdf8;
+    font-weight:700;
+    margin-bottom:25px;
+}
+.card{
+    background:#020617;
+    border-radius:16px;
+    border:1px solid rgba(255,255,255,.06);
+    padding:30px;
+    height:100%;
+}
+.tag{
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:13px;
+    margin:6px;
+    display:inline-block;
+}
+footer{
+    background:#020617;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+<a class="navbar-brand text-white fw-bold" href="index.html">← Back to Portfolio</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+<div class="container">
+<h1>Django Student Enquiry System</h1>
+<p class="col-md-9 mx-auto mt-3">
+A complete web-based enquiry and admission management platform
+built using Django to automate student records, payments, and admin workflows.
+</p>
+</div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="section">
+<div class="container">
+<div class="row g-4 align-items-center">
+
+<div class="col-md-6">
+<h2 class="section-title">Project Overview</h2>
+<p>
+The Django Student Enquiry System is designed for coaching institutes
+and educational organizations to efficiently manage student enquiries
+from initial contact to admission confirmation.
+</p>
+<p>
+The system replaces manual registers with a secure, searchable, and
+centralized digital platform.
+</p>
+</div>
+
+<div class="col-md-6">
+<div class="card">
+<h4 class="section-title">Core Objectives</h4>
+<ul>
+<li>Digitize student enquiry records</li>
+<li>Track enquiry status & payments</li>
+<li>Improve admin efficiency</li>
+<li>Reduce data redundancy</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="section bg-dark">
+<div class="container">
+<h2 class="section-title text-center">Key Features</h2>
+
+<div class="row g-4 mt-4">
+<div class="col-md-4">
+<div class="card">
+<h5>Enquiry Management</h5>
+<p>
+Register student enquiries with automatic enquiry number generation
+and structured data storage.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<h5>Payment Tracking</h5>
+<p>
+Track admission payments, installment records, and payment history
+linked to each enquiry.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<h5>Admin Dashboard</h5>
+<p>
+Centralized admin panel to view, search, filter, and manage
+student records efficiently.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TECH STACK -->
+<section class="section">
+<div class="container text-center">
+<h2 class="section-title">Technology Stack</h2>
+
+<span class="tag">Python</span>
+<span class="tag">Django</span>
+<span class="tag">SQLite / MySQL</span>
+<span class="tag">HTML</span>
+<span class="tag">CSS</span>
+<span class="tag">Bootstrap</span>
+
+</div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="section bg-dark">
+<div class="container">
+<h2 class="section-title text-center">System Workflow</h2>
+
+<div class="row g-4 mt-4">
+<div class="col-md-3">
+<div class="card">
+<h6>1. Enquiry Entry</h6>
+<p>Student details captured through enquiry form.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<h6>2. Auto ID</h6>
+<p>Unique enquiry number generated automatically.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<h6>3. Payment</h6>
+<p>Payments recorded and linked to enquiry.</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<h6>4. Admin Control</h6>
+<p>Search, update, and manage records via dashboard.</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- DEMO -->
+<section class="section" id="demo">
+<div class="container">
+<h2 class="section-title text-center">Project Demo</h2>
+
+<p class="text-center col-md-9 mx-auto mb-5">
+Below are sample screens demonstrating how the Django Student Enquiry System
+works in real-world usage.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card text-center">
+<h6>Student Enquiry Form</h6>
+<img src="enquiry_system.png"
+     class="img-fluid mt-3 rounded"
+     alt="Enquiry Form">
+<p class="mt-3 small">
+Students are registered through a structured enquiry form.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center">
+<h6>Admin Dashboard</h6>
+<img src="images/demo-dashboard.png"
+     class="img-fluid mt-3 rounded"
+     alt="Admin Dashboard">
+<p class="mt-3 small">
+Admins can view, search, and manage enquiries efficiently.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center">
+<h6>Payment Records</h6>
+<img src="images/demo-payments.png"
+     class="img-fluid mt-3 rounded"
+     alt="Payment Records">
+<p class="mt-3 small">
+Payments are tracked and linked to each enquiry.
+</p>
+</div>
+</div>
+
+</div>
+
+<!-- IMPACT -->
+<section class="section">
+<div class="container">
+<h2 class="section-title">Project Impact</h2>
+<p>
+The system significantly reduced paperwork, improved data accuracy,
+and enabled institutes to manage hundreds of enquiries efficiently.
+It provides a scalable foundation for future features like analytics
+and CRM integration.
+</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4">
+<p class="mb-0">© 2026 Faisal Khurshid • Django Student Enquiry System</p>
+</footer>
+
+</body>
+</html>
